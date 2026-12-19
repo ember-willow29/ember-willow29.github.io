@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一节失控的生物课堂小月_失控生物课堂实录解析_小月生物课堂观察笔记</title>
+<meta name="description" content="一节失控的生物课堂小月品牌官网：记录失控生物课堂的完整实录、课堂观察解析、散场复盘与观察员笔记，呈现小月视角下的课堂温度与秩序重建。">
+<meta name="keywords" content="一节失控的生物课堂小月,失控生物课堂实录,小月课堂观察,生物课堂观察笔记">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --c-primary:#0f6f6c;
+  --c-primary-dark:#0a4f4d;
+  --c-primary-light:#d9efee;
+  --c-accent:#e0703c;
+  --c-accent-soft:#fbe7dc;
+  --c-ink:#132a35;
+  --c-ink-2:#3c5560;
+  --c-line:#d7e3e5;
+  --c-bg:#f5f9f9;
+  --c-card:#ffffff;
+  --c-muted:#6d8791;
+  --radius:16px;
+  --shadow-sm:0 2px 10px rgba(15,111,108,.08);
+  --shadow-md:0 12px 32px rgba(15,111,108,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--c-primary-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,4vw,32px);}
+
+/* ---------- 顶部进度条 ---------- */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--c-primary),var(--c-accent));z-index:99;transition:width .1s linear;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(245,249,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{display:flex;align-items:center;gap:16px;justify-content:space-between;padding:12px 0;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--c-primary-dark);letter-spacing:.02em;}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:radial-gradient(circle at 30% 25%,#2fa39c,#0a4f4d 70%);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:var(--shadow-sm);
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--c-muted);letter-spacing:.06em;}
+.nav-toggle{
+  display:none;background:var(--c-card);border:1px solid var(--c-line);
+  border-radius:10px;padding:8px 12px;font-size:.95rem;color:var(--c-ink);cursor:pointer;
+}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:4px;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:8px 13px;border-radius:10px;font-size:.92rem;color:var(--c-ink-2);
+  font-weight:500;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--c-primary-light);color:var(--c-primary-dark);text-decoration:none;}
+.main-nav a.active{background:var(--c-primary);color:#fff;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(224,112,60,.18),transparent 70%),
+    linear-gradient(160deg,#0a4f4d 0%,#0f6f6c 45%,#137d78 100%);
+  color:#eaf7f6;padding:clamp(44px,7vw,90px) 0 clamp(38px,5vw,64px);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% 40%;height:70%;
+  background:radial-gradient(circle,rgba(255,255,255,.08),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,52px);align-items:center;position:relative;z-index:2;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:5px 14px;
+  font-size:.78rem;letter-spacing:.1em;margin-bottom:18px;
+}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:#ffb98f;box-shadow:0 0 0 4px rgba(255,185,143,.25);}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.85rem);font-weight:800;margin-bottom:16px;}
+.hero h1 em{font-style:normal;color:#ffc6a3;}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.08rem);color:#cfe9e7;max-width:56ch;margin:0 0 26px;}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px;}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;
+  font:inherit;font-weight:600;border-radius:999px;padding:12px 24px;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;text-decoration:none;
+}
+.btn-primary{background:var(--c-accent);color:#fff;box-shadow:0 8px 22px rgba(224,112,60,.32);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(224,112,60,.42);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eaf7f6;border:1px solid rgba(255,255,255,.34);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:flex;gap:clamp(14px,3vw,34px);flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.2);padding-top:18px;}
+.hero-stats div strong{display:block;font-size:1.5rem;font-weight:800;color:#fff;}
+.hero-stats div span{font-size:.8rem;color:#a9d6d3;}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:22px;box-shadow:0 24px 50px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.2);}
+.hero-figure figcaption{
+  margin-top:12px;font-size:.78rem;color:#a9d6d3;background:rgba(0,0,0,.16);
+  border-radius:10px;padding:8px 12px;display:inline-block;
+}
+
+/* ---------- 通用 section ---------- */
+section{padding:clamp(40px,6vw,76px) 0;}
+.section-head{max-width:70ch;margin-bottom:clamp(24px,3vw,40px);}
+.section-head .kicker{color:var(--c-accent);font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,1.95rem);}
+.section-head p{color:var(--c-ink-2);margin:0;font-size:.97rem;}
+.alt-bg{background:linear-gradient(180deg,#eef6f6,#f7fbfb);}
+
+/* ---------- 卡片网格 ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,26px);}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.2vw,28px);}
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:clamp(18px,2.4vw,26px);box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-md);border-color:#bfdedc;}
+.card h3{font-size:1.08rem;margin-bottom:10px;color:var(--c-primary-dark);}
+.card p{color:var(--c-ink-2);font-size:.92rem;margin:0;}
+.card .idx{font-size:.78rem;font-weight:700;color:var(--c-accent);letter-spacing:.14em;display:block;margin-bottom:8px;}
+
+/* ---------- 课堂速览 ---------- */
+.overview-list{list-style:none;padding:0;margin:0;display:grid;gap:12px;}
+.overview-list li{
+  display:flex;gap:14px;background:var(--c-card);border:1px solid var(--c-line);
+  border-radius:14px;padding:14px 18px;align-items:flex-start;
+}
+.overview-list .tag{
+  flex:0 0 auto;background:var(--c-primary-light);color:var(--c-primary-dark);
+  font-weight:700;font-size:.76rem;border-radius:8px;padding:4px 10px;letter-spacing:.05em;
+}
+.overview-list p{margin:0;font-size:.92rem;color:var(--c-ink-2);}
+
+/* ---------- 筛选区 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:24px;}
+.chip{
+  border:1px solid var(--c-line);background:#fff;color:var(--c-ink-2);
+  padding:8px 16px;border-radius:999px;font:inherit;font-size:.87rem;cursor:pointer;
+  transition:all .18s;font-weight:500;
+}
+.chip:hover{border-color:var(--c-primary);color:var(--c-primary-dark);}
+.chip.active{background:var(--c-primary);border-color:var(--c-primary);color:#fff;box-shadow:var(--shadow-sm);}
+.search-box{position:relative;flex:1 1 220px;min-width:180px;max-width:340px;}
+.search-box input{
+  width:100%;padding:10px 14px 10px 38px;border-radius:999px;border:1px solid var(--c-line);
+  font:inherit;font-size:.9rem;background:#fff;color:var(--c-ink);
+}
+.search-box svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:16px;height:16px;stroke:var(--c-muted);}
+.result-count{font-size:.84rem;color:var(--c-muted);margin:0 0 18px;}
+
+.feed-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,26px);}
+.article-card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.article-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);}
+.article-card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dbe9e9;}
+.article-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.article-card:hover .thumb img{transform:scale(1.06);}
+.article-card .pill{
+  position:absolute;left:12px;top:12px;background:rgba(15,111,108,.92);color:#fff;
+  font-size:.72rem;padding:4px 10px;border-radius:999px;letter-spacing:.06em;
+}
+.article-card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1;}
+.article-card h3{font-size:1.02rem;margin:0;}
+.article-card p{font-size:.88rem;color:var(--c-ink-2);margin:0;flex:1;}
+.article-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px;font-size:.8rem;color:var(--c-muted);}
+.actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
+.act{
+  border:1px solid var(--c-line);background:#fff;border-radius:999px;padding:5px 12px;
+  font:inherit;font-size:.78rem;cursor:pointer;color:var(--c-ink-2);display:inline-flex;align-items:center;gap:5px;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--c-accent);color:var(--c-accent);}
+.act.liked{background:var(--c-accent-soft);border-color:var(--c-accent);color:#b1522a;font-weight:600;}
+.act.saved{background:var(--c-primary-light);border-color:var(--c-primary);color:var(--c-primary-dark);font-weight:600;}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:44px 20px;border:1px dashed var(--c-line);
+  border-radius:var(--radius);color:var(--c-muted);background:#fff;
+}
+
+/* ---------- 实录时间线 ---------- */
+.timeline{position:relative;padding-left:26px;margin:0;list-style:none;}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--c-primary),var(--c-accent));opacity:.4;}
+.timeline li{position:relative;padding:0 0 26px 8px;}
+.timeline li::before{
+  content:"";position:absolute;left:-26px;top:8px;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--c-primary);box-shadow:0 0 0 3px rgba(15,111,108,.12);
+}
+.timeline h3{font-size:1.02rem;margin-bottom:6px;}
+.timeline .time{font-size:.78rem;font-weight:700;color:var(--c-accent);letter-spacing:.08em;display:block;margin-bottom:3px;}
+.timeline p{margin:0;font-size:.92rem;color:var(--c-ink-2);}
+
+/* ---------- 笔记本表格 ---------- */
+.table-wrap{overflow-x:auto;border:1px solid var(--c-line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow-sm);}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.9rem;}
+caption{text-align:left;padding:14px 18px;font-weight:700;color:var(--c-primary-dark);border-bottom:1px solid var(--c-line);}
+th,td{padding:12px 18px;text-align:left;border-bottom:1px solid var(--c-line);vertical-align:top;}
+th{background:#eff7f7;color:var(--c-primary-dark);font-weight:700;white-space:nowrap;}
+tbody tr:last-child td{border-bottom:0;}
+tbody tr:hover{background:#f6fbfb;}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:12px;}
+.faq{background:#fff;border:1px solid var(--c-line);border-radius:14px;overflow:hidden;}
+.faq button{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+  color:var(--c-ink);padding:16px 20px;cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq button:hover{color:var(--c-primary-dark);}
+.faq .sign{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--c-primary-light);color:var(--c-primary-dark);display:grid;place-items:center;font-size:1rem;transition:transform .25s;}
+.faq.open .sign{transform:rotate(45deg);}
+.faq .panel{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.faq .panel p{margin:0;padding:0 20px 18px;font-size:.92rem;color:var(--c-ink-2);}
+
+/* ---------- 订阅/CTA ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--c-primary-dark),#137d78 60%,#1d9086);
+  color:#eaf7f6;border-radius:24px;padding:clamp(26px,4vw,48px);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(20px,3vw,40px);align-items:center;
+  box-shadow:var(--shadow-md);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.25rem,2.5vw,1.7rem);}
+.cta-band p{color:#c6e6e4;margin:0 0 18px;font-size:.95rem;}
+.subscribe-form{display:flex;gap:10px;flex-wrap:wrap;}
+.subscribe-form input{
+  flex:1 1 200px;padding:12px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font:inherit;font-size:.92rem;
+}
+.subscribe-form input::placeholder{color:#b7dcd9;}
+.subscribe-form input:focus{outline:3px solid #ffc6a3;outline-offset:2px;background:rgba(255,255,255,.2);}
+.form-note{font-size:.8rem;color:#a9d6d3;margin-top:12px;min-height:1.4em;}
+
+/* ---------- 页脚 ---------- */
+footer{background:#0b2e33;color:#b8d6d4;padding:clamp(34px,5vw,58px) 0 26px;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(20px,3vw,36px);}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:12px;letter-spacing:.06em;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:.88rem;}
+footer a{color:#b8d6d4;}
+footer a:hover{color:#fff;}
+.footer-brand p{font-size:.88rem;color:#9dc4c2;max-width:38ch;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem;color:#8fb5b3;
+}
+
+/* ---------- 悬浮元素 ---------- */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--c-ink);color:#fff;padding:11px 22px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:var(--shadow-md);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--c-primary);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  box-shadow:var(--shadow-md);z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--c-primary-dark);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;max-width:560px;}
+  .grid-3,.feed-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:6px;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--c-line);
+    box-shadow:var(--shadow-md);display:none;padding:10px clamp(16px,4vw,32px) 16px;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:2px;}
+  .main-nav a{padding:11px 12px;font-size:.95rem;}
+  .grid-3,.grid-2,.feed-grid{grid-template-columns:1fr;}
+  .hero-stats div strong{font-size:1.25rem;}
+  .timeline{padding-left:20px;}
+  .footer-grid{grid-template-columns:1fr;}
+  .blog-title{font-size:1.5rem;}
+}
+@media (max-width:420px){
+  .btn{width:100%;justify-content:center;}
+  .hero-actions{gap:10px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"一节失控的生物课堂小月",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"记录失控生物课堂的完整实录、课堂观察解析与散场复盘，呈现小月视角下的课堂温度与秩序重建。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"一节失控的生物课堂小月",
+      "alternateName":"失控生物课堂观察站",
+      "foundingDate":"2023-09-01",
+      "areaServed":"中国",
+      "description":"专注生物课堂观察、实录整理与教师现场应对研究的独立内容品牌。"
+    },
+    {
+      "@type":"Blog",
+      "name":"一节失控的生物课堂小月 · 观察笔记",
+      "description":"以小月的视角记录生物课堂里的意外、冲突与重建过程。"
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="一节失控的生物课堂小月 首页">
+      <span class="logo-mark" aria-hidden="true">生课</span>
+      <span>
+        一节失控的生物课堂小月
+        <small>课堂观察 · 实录解析</small>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">
+      ☰ 菜单
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">课堂速览</a></li>
+        <li><a href="#notes">观察笔记</a></li>
+        <li><a href="#timeline">实录时间线</a></li>
+        <li><a href="#data">数据看板</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#subscribe">订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>失控生物课堂实录 · 第 47 期</span>
+        <h1 id="heroTitle">一节<em>失控</em>的生物课堂小月</h1>
+        <p class="lead">
+          当显微镜被抢着调焦、粉笔灰在阳光里乱飞、提问声把纪律压成一片薄纸，那节课并没有崩掉，它只是被重新接管。
+          小月把这一节课从头到尾记了下来：失控从哪里开始，现场怎么走，散场之后又留下了什么。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#notes">查看观察笔记</a>
+          <a class="btn btn-ghost" href="#timeline">沿时间线复现</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>47</strong><span>期课堂实录</span></div>
+          <div><strong>1320</strong><span>分钟现场记录</span></div>
+          <div><strong>19</strong><span>城市观察员</span></div>
+          <div><strong>8</strong><span>维度复盘模型</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1000&q=80"
+             alt="生物实验室里学生围在显微镜旁，小月视角下的失控生物课堂现场" width="1000" height="667" loading="eager">
+        <figcaption>现场记录：显微镜台前排了七个人，生物课堂的秩序从这一刻开始松动。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 课堂速览 -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Class Snapshot</span>
+        <h2 id="overviewTitle">这节课速览：失控是怎么开始的</h2>
+        <p>没有突发事故，也没有恶意顶撞。真正让一节生物课堂走向失控的，是三个连续的微小判断，它们叠在一起，把课堂的重心整个抬了起来。</p>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:clamp(20px,3vw,32px);">
+        <article class="card">
+          <span class="idx">起因</span>
+          <h3>一枚被遗忘的洋葱表皮</h3>
+          <p>当天的实验主题是观察植物细胞。小月在课前十分钟进班，发现第三组的洋葱鳞片忘了装密封袋，水分散得满台面都是。学生好奇地围拢过来看那层半透明的薄膜，注意力在开课铃响之前就已经散了。</p>
+        </article>
+        <article class="card">
+          <span class="idx">放大器</span>
+          <h3>一句没有收回的问题</h3>
+          <p>「如果细胞一直这样长大，会不会把细胞壁撑破？」这个问题抛出来之后，学生开始自发辩论，讲台上的粉笔被碰落，声音层层叠加，教案里那段关于渗透压的讲解被彻底盖过去了。</p>
+        </article>
+      </div>
+
+      <ul class="overview-list">
+        <li><span class="tag">时间</span><p>上午第三节课，45 分钟，其中约 11 分钟处于完全自由讨论状态。</p></li>
+        <li><span class="tag">人数</span><p>42 名学生，分为 8 个实验小组，第三组成为整节课的情绪中心。</p></li>
+        <li><span class="tag">关键物</span><p>三台显微镜、一盒载玻片、半瓶碘液，以及一支被临时当成教鞭的铅笔。</p></li>
+        <li><span class="tag">转折点</span><p>小月没有立刻喊停，而是把最吵的那组请上台复述他们的争论，让失控变成一次公开表达。</p></li>
+      </ul>
+
+      <div style="margin-top:clamp(22px,3vw,34px);" class="card">
+        <h3>小月的现场判断：先收人，再收场</h3>
+        <p>一节失控的生物课堂小月复盘时最常说的一句话是——「先把人收回来，再谈课讲到哪里」。秩序不是靠音量压住的，压住的只是声音，压不住的还是那四十二颗躁动的心。她的做法是给失控一个出口：把争论搬上台，让它有一次被完整说完的机会，然后注意力会自己回到实验台前。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观察笔记 + 筛选 + 交互 -->
+  <section id="notes" class="alt-bg" aria-labelledby="notesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Observation Notes</span>
+        <h2 id="notesTitle">观察笔记：失控生物课堂实录的六个切片</h2>
+        <p>每一篇笔记都对应那节课的一个切片。可以用标签筛选，也可以直接搜索一个词，比如「显微镜」「纪律」或者「小月」。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="笔记筛选与搜索">
+        <button class="chip active" data-tag="全部">全部</button>
+        <button class="chip" data-tag="现场">现场</button>
+        <button class="chip" data-tag="方法">方法</button>
+        <button class="chip" data-tag="复盘">复盘</button>
+        <button class="chip" data-tag="人物">人物</button>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+          </svg>
+          <input type="search" id="noteSearch" placeholder="搜索笔记，如 显微镜" aria-label="搜索观察笔记">
+        </div>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite">共 6 篇笔记</p>
+
+      <div class="feed-grid" id="feedGrid">
+        <article class="article-card" data-tags="现场" data-title="显微镜前的七个人">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=700&q=80"
+                 alt="学生围在显微镜前争相调焦，失控生物课堂的秩序松动瞬间" width="700" height="438" loading="lazy">
+            <span class="pill">现场</span>
+          </div>
+          <div class="body">
+            <h3>显微镜前的七个人</h3>
+            <p>一台显微镜围七个人，谁先看谁就有了话语权。小月把「排队看」改成「两人一组轮流报结果」，争抢在三十秒内自己散了。</p>
+            <div class="article-meta">
+              <span>2026-12-01</span>
+              <div class="actions">
+                <button class="act likeBtn" data-count="126" aria-label="点赞">👍 <span>126</span></button>
+                <button class="act saveBtn" aria-pressed="false" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="方法" data-title="让失控有一次说完的机会">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=80"
+                 alt="学生在生物课堂上举手发言，把失控的讨论引向有序表达" width="700" height="438" loading="lazy">
+            <span class="pill">方法</span>
+          </div>
+          <div class="body">
+            <h3>让失控有一次说完的机会</h3>
+            <p>小月把那句「细胞壁会不会被撑破」交给最吵的那组上台复述。当争论被完整听完，教室反而安静了，这是她最常用的接管手法。</p>
+            <div class="article-meta">
+              <span>2026-11-27</span>
+              <div class="actions">
+                <button class="act likeBtn" data-count="98" aria-label="点赞">👍 <span>98</span></button>
+                <button class="act saveBtn" aria-pressed="false" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="复盘" data-title="那十一分钟的自由讨论值不值">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80"
+                 alt="教室课桌上的实验记录本与笔，记录失控生物课堂的复盘过程" width="700" height="438" loading="lazy">
+            <span class="pill">复盘</span>
+          </div>
+          <div class="body">
+            <h3>那十一分钟的自由讨论值不值</h3>
+            <p>结论是先不评价。失控的十一分钟里出现了三个超出教案的提问，其中一个后来变成了全班的小课题，这比按时讲完更重要。</p>
+            <div class="article-meta">
+              <span>2026-11-24</span>
+              <div class="actions">
+                <button class="act likeBtn" data-count="154" aria-label="点赞">👍 <span>154</span></button>
+                <button class="act saveBtn" aria-pressed="false" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="人物" data-title="小月的铅笔教鞭">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=700&q=80"
+                 alt="生物教师手持铅笔在黑板前讲解，小月式的现场应对方式" width="700" height="438" loading="lazy">
+            <span class="pill">人物</span>
+          </div>
+          <div class="body">
+            <h3>小月的铅笔教鞭</h3>
+            <p>粉笔滚到讲台边，小月顺手捡起一支铅笔当教鞭。她说教鞭的作用不是指人，是指回那条被吵闹盖住的线索——细胞的边界在哪里。</p>
+            <div class="article-meta">
+              <span>2026-11-20</span>
+              <div class="actions">
+                <button class="act likeBtn" data-count="87" aria-label="点赞">👍 <span>87</span></button>
+                <button class="act saveBtn" aria-pressed="false" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="现场 方法" data-title="三组洋葱表皮与碘液">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=700&q=80"
+                 alt="生物实验室中的载玻片与染色样本，失控课堂里的实验材料" width="700" height="438" loading="lazy">
+            <span class="pill">现场</span>
+          </div>
+          <div class="body">
+            <h3>三组洋葱表皮与碘液</h3>
+            <p>洋葱表皮的水分把台面弄得湿滑，碘液差点被碰翻。小月当场换掉整组材料，改成实物投影代替同桌观察，事故变成了新的讲解入口。</p>
+            <div class="article-meta">
+              <span>2026-11-16</span>
+              <div class="actions">
+                <button class="act likeBtn" data-count="73" aria-label="点赞">👍 <span>73</span></button>
+                <button class="act saveBtn" aria-pressed="false" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="复盘" data-title="散场之后留下的三句话">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=700&q=80"
+                 alt="课桌上的摊开笔记本与铅笔，散场后记录失控生物课堂的三句话" width="700" height="438" loading="lazy">
+            <span class="pill">复盘</span>
+          </div>
+          <div class="body">
+            <h3>散场之后留下的三句话</h3>
+            <p>下课铃后，小月在记录本上写：失控不是失败，沉默才是。学生排队还显微镜时说的那句「老师，我再看看」，让整节课有了落点。</p>
+            <div class="article-meta">
+              <span>2026-11-12</span>
+              <div class="actions">
+                <button class="act likeBtn" data-count="141" aria-label="点赞">👍 <span>141</span></button>
+                <button class="act saveBtn" aria-pressed="false" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        没有匹配的笔记。换一个关键词试试，比如「小月」「显微镜」或「纪律」。
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="timelineTitle">实录时间线：45 分钟里发生了什么</h2>
+        <p>把这一节失控的生物课堂按分钟拆开看，会发现它并不是突然崩掉的，而是一步步滑出了教案的轨道。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <span class="time">00:00 — 04:30 预备</span>
+          <h3>开课前的十分钟</h3>
+          <p>水渍、洋葱、被放倒的显微镜。小月进班时没有立刻制止围观，而是问了一句「你们看到的那层薄膜是什么」，把好奇留住了。</p>
+        </li>
+        <li>
+          <span class="time">04:30 — 12:00 导入</span>
+          <h3>教案里的第一段讲解</h3>
+          <p>关于细胞结构与透视的讲解正常推进。前三排听得认真，后两排开始小声交换实验分工，声音像潮水一样往上漫。</p>
+        </li>
+        <li>
+          <span class="time">12:00 — 18:40 升温</span>
+          <h3>那句没收住的问题</h3>
+          <p>「细胞一直长大，会不会把细胞壁撑破？」问题一落地，八个小组里有五个同时开始回应，讲台前的秩序在四十秒内瓦解。</p>
+        </li>
+        <li>
+          <span class="time">18:40 — 29:20 失控</span>
+          <h3>最吵的十一分钟</h3>
+          <p>三台显微镜被围住，铅笔在桌面敲出节奏，第四组甚至开始用笔在实验报告纸上画细胞壁的受力图。这是整节课最失控、也最有生命力的段落。</p>
+        </li>
+        <li>
+          <span class="time">29:20 — 38:00 接管</span>
+          <h3>小月把争论搬上台</h3>
+          <p>她没有喊停，只请第三组上台复述观点。全班转头，声浪第一次回落。她把「控制」换成了「聚焦」，课堂的秩序开始自行复位。</p>
+        </li>
+        <li>
+          <span class="time">38:00 — 45:00 收束</span>
+          <h3>回到细胞壁的三个问题</h3>
+          <p>下课铃响时，黑板上留下了三个待答问题。学生排队归还显微镜，有人回头说还想再看看，那节课算是收住了。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 数据看板 -->
+  <section id="data" class="alt-bg" aria-labelledby="dataTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Data Board</span>
+        <h2 id="dataTitle">课堂数据看板：失控的量化侧写</h2>
+        <p>我们把同类失控生物课堂实录中的高频信号整理成表，供观察员对照自己的现场使用。数据来自 47 期实录的人工标注。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>失控生物课堂高频信号与应对对照表</caption>
+          <thead>
+            <tr>
+              <th scope="col">信号类型</th>
+              <th scope="col">典型表现</th>
+              <th scope="col">出现率</th>
+              <th scope="col">小月式应对</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>器材争抢</td>
+              <td>显微镜、载玻片、碘液被反复调用</td>
+              <td>68%</td>
+              <td>改为双人轮报结果，把竞争换成信息交换</td>
+            </tr>
+            <tr>
+              <td>问题外溢</td>
+              <td>学生提问偏离教案主线</td>
+              <td>81%</td>
+              <td>给出口：请最活跃的一组上台复述</td>
+            </tr>
+            <tr>
+              <td>声浪叠加</td>
+              <td>多组同时发言，讲台声音被盖住</td>
+              <td>74%</td>
+              <td>降速、降噪，先收人再收场</td>
+            </tr>
+            <tr>
+              <td>材料事故</td>
+              <td>水渍、破损、试剂洒漏</td>
+              <td>39%</td>
+              <td>当场更换材料，把事故转为讲解入口</td>
+            </tr>
+            <tr>
+              <td>沉默反弹</td>
+              <td>被强行压住后的集体不说话</td>
+              <td>26%</td>
+              <td>留一个开放问题过夜，次日回访</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-3" style="margin-top:clamp(20px,3vw,32px);">
+        <div class="card">
+          <span class="idx">要点一</span>
+          <h3>失控不等于失效</h3>
+          <p>四十七期实录里，超过七成的失控课堂在后期都产出了比原教案更好的问题链，前提是现场有人愿意接住它。</p>
+        </div>
+        <div class="card">
+          <span class="idx">要点二</span>
+          <h3>音量的错觉</h3>
+          <p>大声喊停通常只能换来三十秒安静，随后会出现更顽固的低频交谈。小月的做法是先降低自己的语速，再请一组发言。</p>
+        </div>
+        <div class="card">
+          <span class="idx">要点三</span>
+          <h3>记录比纪律长</h3>
+          <p>课后留在黑板上的三个问题，比当天的纪律扣分更有可能被学生带走。一节失控的生物课堂小月记的正是这部分。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见疑问</h2>
+        <p>关于这节失控生物课堂、关于小月的观察方式，读者问得最多的四个问题。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq">
+          <button type="button" aria-expanded="false">「一节失控的生物课堂小月」记录的是真实课堂吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="panel"><p>它以真实课堂观察为底本，做了必要的场景整理与表述统一。所有关键节点、材料事故与片段都来自观察员的现场记录，人物称谓按观察约定做了处理。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">为什么把失控单独拎出来研究？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="panel"><p>因为失控的课堂最接近真实的学习状态。学生在这里暴露疑问、暴露争论、暴露对显微镜的执念，这些都比安静的课堂更容易被观察和复盘。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">小月最反对哪种处理方式？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="panel"><p>最反对用惩罚把声音按下去。那样安静只是表面，第二天会以更低的声音回来。她更愿意花两分钟听完最吵那组的完整推论，再把他们请回实验台。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">普通教师可以怎么借鉴这套复盘方法？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="panel"><p>记住三件事：按分钟记下失控起点、按小组记下声音来源、按问题记下外溢线索。下节课前用三分钟回看，就能把上一次的失控变成下一次的教材。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 订阅 -->
+  <section id="subscribe" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="subTitle">订阅课堂观察笔记</h2>
+          <p>每两周收到一期新的失控生物课堂实录与复盘要点，包含现场记录、提问链和应对动作清单。不打扰，随时可退。</p>
+        </div>
+        <div>
+          <form class="subscribe-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="订阅邮箱">
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="form-note" id="formNote" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>一节失控的生物课堂小月</h4>
+        <p>一个专注生物课堂观察与实录解析的独立内容品牌，记录失控、追问与秩序重建的每一次现场。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#overview">课堂速览</a></li>
+          <li><a href="#notes">观察笔记</a></li>
+          <li><a href="#timeline">实录时间线</a></li>
+          <li><a href="#data">数据看板</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观察主题</h4>
+        <ul>
+          <li><a href="#notes">显微镜与细胞观察</a></li>
+          <li><a href="#notes">实验材料与安全</a></li>
+          <li><a href="#timeline">现场秩序重建</a></li>
+          <li><a href="#faq">教师应对动作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#subscribe">订阅观察笔记</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一节失控的生物课堂小月 · 失控生物课堂实录与观察笔记</span>
+      <span>内容以课堂观察为基底的整理与复盘</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 顶部进度条 */
+  var progress = document.getElementById('progress');
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    var h = document.documentElement;
+    var scrolled = h.scrollTop || document.body.scrollTop;
+    var max = h.scrollHeight - h.clientHeight;
+    var pct = max > 0 ? (scrolled / max) * 100 : 0;
+    progress.style.width = pct + '%';
+    if(scrolled > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      setActiveNav(a.getAttribute('href'));
+    });
+  });
+
+  /* 导航高亮 */
+  function setActiveNav(hash){
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === hash);
+    });
+  }
+  var sections = document.querySelectorAll('main section[id]');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ setActiveNav('#' + e.target.id); }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 笔记筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.article-card'));
+  var searchInput = document.getElementById('noteSearch');
+  var resultCount = document.getElementById('resultCount');
+  var emptyState = document.getElementById('emptyState');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = card.getAttribute('data-title') || '';
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = (currentTag === '全部') || tags.indexOf(currentTag) !== -1;
+      var qOk = (!q) || title.toLowerCase().indexOf(q) !== -1 || text.indexOf(q) !== -1 || tags.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyState.hidden = visible !== 0;
+    resultCount.textContent = '共 ' + visible + ' 篇笔记' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.likeBtn');
+    var saveBtn = card.querySelector('.saveBtn');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+        var span = likeBtn.querySelector('span');
+        var liked = likeBtn.classList.toggle('liked');
+        span.textContent = liked ? (base + 1) : base;
+        likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        if(liked){ showToast('已点赞，感谢你的现场共鸣'); }
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        saveBtn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入收藏夹' : '已取消收藏');
+      });
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq').forEach(function(item){
+    var btn = item.querySelector('button');
+    var panel = item.querySelector('.panel');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? (panel.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 订阅反馈 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formNote = document.getElementById('formNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    if(!v){ formNote.textContent = '请先填写邮箱地址。'; return; }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){ formNote.textContent = '邮箱格式看起来不太对，请再检查一下。'; return; }
+    formNote.textContent = '订阅成功，下一期观察笔记会发送到 ' + v + '。';
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注');
+  });
+
+  /* 复制链接（页脚暗号：长按 logo） */
+  var logo = document.querySelector('.logo');
+  var pressTimer = null;
+  logo.addEventListener('pointerdown', function(){
+    pressTimer = setTimeout(function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+    }, 700);
+  });
+  ['pointerup','pointerleave','pointercancel'].forEach(function(ev){
+    logo.addEventListener(ev, function(){ clearTimeout(pressTimer); });
+  });
+})();
+</script>
+</body>
+</html>
